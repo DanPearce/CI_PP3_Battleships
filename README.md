@@ -1,7 +1,7 @@
 # Battleships! - The command-line version of the all time classic!
-Developed by, [Dan Pearce](https://danpearce.software/)
+Developed by, [Dan Pearce](https://danielpearce.co.uk/)
 
-[View the live application](https://ci-pp3-battleships-danpearce.herokuapp.com/)
+[View the live application](https://battleships.danielpearce.co.uk/)
 
 ![Screen Capture](docs/images/battleships-sc.png)
 
