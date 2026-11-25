@@ -433,6 +433,11 @@ The [PEP8 Validation Service](http://pep8online.com/) was used to check the Pyth
 | Upon adding the login feature, I was presented with an error at the end while trying to increment the PLAYER_SCORE. | I had to convert the value from the spreadsheet to an integer, I done this by using the int() method. |
 
 ## Deployment
+
+### Live site
+
+The live site is at <https://battleships.danielpearce.co.uk/>. The pages are checked automatically on every change.
+
 This application was deployed to Heroku via the Heroku Command Line Interface(CLI).
 
 ### Heroku Application Set-up
