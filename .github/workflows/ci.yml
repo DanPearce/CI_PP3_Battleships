@@ -1,0 +1,29 @@
+name: CI
+
+# Runs the checks on every pull request and every push to main. Keep the job name "test".
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Check the game files
+        run: |
+          node --check index.js
+          python -m py_compile run.py login.py masked_input.py colours.py
